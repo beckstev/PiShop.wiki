@@ -42,6 +42,6 @@ _If you are using a Pi **older** than model 3, please add a Wifi modul_
 * outlet strip
 * soldering iron
 * [two ultrasonic sensors](https://www.amazon.de/gp/product/B01M9CMJ9O/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) ( + 2 resistors to control the sensitivity) 
-* breadboard, switches (for prototyping)
+* breadboard (for prototyping)
 * jumper cables (for prototyping)
 * cables
