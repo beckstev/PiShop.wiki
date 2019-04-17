@@ -45,3 +45,4 @@ _If you are using a Pi **older** than model 3, please add a Wifi modul_
 * breadboard (for prototyping)
 * jumper cables (for prototyping)
 * cables
+* silicone
